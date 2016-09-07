@@ -1,9 +1,9 @@
 **# LINUX COMMANDS**
 
-apt-get // Search for and install software packages
-echo // Display message on screen
-export // set an environment variable
-ifconfig // Configure a network interface
+1. apt-get // Search for and install software packages
+2. echo // Display message on screen
+3. export // set an environment variable
+4. ifconfig // Configure a network interface
 install // Copy files and set attributes
 less // Display output one screen at a time      
 passwd // Modify a user password
