@@ -1,8 +1,8 @@
 **# LINUX COMMANDS**
 
-+apt-get // Search for and install software packages
-+echo // Display message on screen
-+export // set an environment variable
++ apt-get // Search for and install software packages
++ echo // Display message on screen
++ export // set an environment variable
 +ifconfig // Configure a network interface
 install // Copy files and set attributes
 less // Display output one screen at a time      
