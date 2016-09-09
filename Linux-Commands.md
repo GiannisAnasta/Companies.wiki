@@ -12,6 +12,7 @@
 + users // List users currently logged in
 + clear // изчиства показваната информация в конзолата...Clear terminal screen
 + free // показва използваната памет
++ rm "file" // deletes the file
 + file file // показва формата на файла
 + head file // показва първите 5 реда от даден файл
 + pwd // показва в коя директория се намирате в момента
